@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="playtime"
+version="1.0.0"
+displayName="游玩时长统计 / Play Time"
+authors="PlayTime Contributors"
+description='''按现实时间统计每名玩家的游玩时长，累计值保存在存档里，随时可见。
+屏幕角落常驻 HUD，显示「累计」和「本次」两行，按 P 键可开关。
+指令：/playtime 看自己的，/playtime top [n] 看排行榜，/playtime <玩家名> 查别人（离线也能查）。
+HUD 的位置、是否显示某一项、有没有底板，都可以在 config/playtime-client.toml 里改。
+说明：单机打开暂停菜单时服务端不运行，这段时间不计入时长。'''
+
+[[dependencies.playtime]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.playtime]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
